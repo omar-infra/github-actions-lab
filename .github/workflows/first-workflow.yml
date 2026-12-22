@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check Ubuntu version
-        run: lsb-release -a
+        run: lsb_release -a
 
       - name: Show a Messagae
         run: echo "Hi"
