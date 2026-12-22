@@ -6,7 +6,6 @@ jobs:
   first-job:
     runs-on: ubuntu-latest
 
-steps:
-  - name: Say Hello
-    run: echo "Hello!"
-  
+    steps:
+      - name: Say Hello
+        run: echo "Hello!"
