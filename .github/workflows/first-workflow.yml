@@ -12,3 +12,11 @@ jobs:
 
       - name: Current Direction
         run: pwd
+  second-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Ubuntu version
+        run: lsb-release -a
+
+      - name: Show a Messagae
+        run: echo "Hi"
