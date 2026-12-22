@@ -1,23 +1,15 @@
-name: My first workflow
+name: Matrix lesson
 
 on: push
 
 jobs:
-  first-job:
+  test:
     runs-on: ubuntu-latest
 
-    steps:
-      - name: Say Hello
-        run: echo "Hello!"
+    strategy:
+      matrix:
+        python-versions: ["3.10", "3.11", "3.12"]
 
-      - name: Current Direction
-        run: pwd
-  second-job:
-    needs: first-job
-    runs-on: ubuntu-latest
     steps:
-      - name: Check Ubuntu version
-        run: lsb_release -a
-
-      - name: Show a Messagae
-        run: echo "Hi"
+      - name: show Python Versions
+        run: echo "Testing Python ${{ matrix.python-versions }}"
