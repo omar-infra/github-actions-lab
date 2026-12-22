@@ -1,15 +1,59 @@
-name: Matrix lesson
+name: workflow
 
 on: push
 
 jobs:
   test:
     runs-on: ubuntu-latest
-
     strategy:
       matrix:
-        python-versions: ["3.10", "3.11", "3.12"]
+        versions: ["3.10", "3.11", "3.12"]
+        
+    steps:
+      - name: Show Versions
+        run: echo "Python Versions ${{ matrix.versions }}"
+
+  summary:
+    needs: test
+    runs-on: ubuntu-latest
 
     steps:
-      - name: show Python Versions
-        run: echo "Testing Python ${{ matrix.python-versions }}"
+      - name: Final
+        run: echo "All tests completed"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
